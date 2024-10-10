@@ -20,3 +20,17 @@ From the above, you'll see two different URLs that you may want to customize bas
 This is the URL we're loading into a Chromium window. This can be any website or webpage you'd like. 
 `'http://ontime.local:5000/open-url'`
 This is the URL of WebDisplayAPI. 
+
+# Alternative Companion Configuration
+***
+BitFocus Companion also offers a *Generic HTTP Requests Module* Connection ["Module"]. This option always works, and can also be easier to understand and cleaner.
+
+* In the Connections tab, under "Add connection" choose "Generic: HTTP Requests".
+* Label the "http configuration" to WebDisplayAPI (or your own preference).
+* Set the Base URL to the API URL (For example: http://ontime.local:5000/open-url).
+* Add a new button in the Buttons tab.
+* In Press actions, select the connection you just added.
+* Set "Body" to:
+`{"url": "http://ontime.local:4001/timer"}`
+[Replace the URL with the page you want to load]
+* URI and header input can be left blank. Content Type should be "application/json". JSON Response Data Variable can be set to "None".
